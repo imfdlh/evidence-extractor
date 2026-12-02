@@ -2,6 +2,9 @@
 
 A local Streamlit application that retrieves behavioral indicators for one selected competency and extracts supporting passages from an interview transcript using Ollama and Elasticsearch.
 
+Check out the static prototype:
+[https://evidence-extractor.streamlit.app/](https://evidence-extractor.streamlit.app/)
+
 ## Overview
 
 For each submission, the app:

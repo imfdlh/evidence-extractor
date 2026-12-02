@@ -1,0 +1,39 @@
+DUMMY INTERVIEW TRANSCRIPT
+Scenario: Recruitment interview for a student organization committee
+Candidate: Rani (fictional)
+
+INTERVIEWER: Tell us about a time you worked with a team to organize an activity.
+
+CANDIDATE: Last semester, I was part of a six-person committee organizing a faculty career day. We disagreed about the format. Some members wanted a formal seminar, while others preferred small discussion booths. I asked everyone to explain what they thought students needed, then summarized the main points to check that I had understood their views. We agreed on a short opening session followed by discussion booths, so we could keep the speakers' formal presentations and still give students time for smaller conversations.
+
+INTERVIEWER: How did you communicate the proposal and handle the practical disagreement?
+
+CANDIDATE: I prepared a short slide deck. I presented the problem first, then student feedback, the two format options, and finally the proposed schedule and responsibilities. Afterward, I asked, "Which part of this plan might be difficult to implement?" One member was still unsure about the booth arrangement, so I showed a simple floor plan and explained the participant flow. I asked them to describe how they understood it so I could check whether my explanation was clear.
+
+There was also a disagreement about the event backdrop. The publication team wanted a large printed backdrop, but the finance team said the remaining budget was insufficient. I suggested a smaller banner combined with a reusable display board we already owned. The publication team could still display the event identity, and the finance team could stay within budget. Both teams accepted the option. I shared the updated dimensions and vendor details so everyone worked from the same information.
+
+INTERVIEWER: What did you do when preparations started falling behind?
+
+CANDIDATE: Two weeks before the event, registration was lower than expected. Some people thought the posters were the problem. I checked the registration data and asked a few classmates why they had not registered. Several had classes during the original session time. I brought that information to the committee and suggested moving one discussion session later in the afternoon. I also volunteered to contact registered participants and explain the schedule change.
+
+I noticed that one discussion area was outdoors and we had no backup in case of rain. I checked room availability with the faculty office and added an indoor alternative to our shared plan. No one had assigned that task to me, but I thought it was better to confirm it before the event day.
+
+INTERVIEWER: How did you organize the work and help the other committee members?
+
+CANDIDATE: I created a shared spreadsheet with each task, its owner, deadline, status, and next action. I used separate tabs for registration and venue arrangements. After coordination meetings, I updated the sheet, recorded decisions and pending items, and posted a summary in our WhatsApp group twice a week. When a deadline changed, I highlighted it and tagged the people affected.
+
+A new volunteer was unfamiliar with the registration spreadsheet. I showed them how to check duplicate entries, update attendance, and use filters. I also shared a short instruction sheet so they could manage the list independently. I checked in before the event to see whether they needed help.
+
+INTERVIEWER: How did you balance your committee responsibilities with your studies, and how reliable were you in completing tasks?
+
+CANDIDATE: At the start of each week, I listed my assignments and committee tasks. I prioritized tasks that could block other people, such as confirming the room and sending participant updates. Every evening, I reviewed what was completed, what was pending, and what needed follow-up. I attended scheduled committee meetings on time and usually sent updates without being reminded.
+
+Once, I realized I could not finish the complete participant guide by the agreed date because the speaker details had not arrived. I informed the program coordinator two days before the deadline and offered two options: send the general guide on the original date and add the speaker details later, or submit the complete guide one day later. We agreed on the first option so the publication team could proceed. I sent the complete version the following day as agreed.
+
+INTERVIEWER: Did you contribute anything beyond your assigned tasks?
+
+CANDIDATE: After the event, I created a feedback form even though it was not assigned to me. I summarized the responses for the committee and prepared a handover note containing the spreadsheet links, vendor contacts, venue information, and suggestions for the next team. I thought this would save them from having to search through old chat messages.
+
+INTERVIEWER: Is there anything else you would like us to know?
+
+CANDIDATE: I enjoy photography and usually take pictures at campus events, but I would not say that hobby is related to every committee task. In teamwork, I try to understand different views, communicate changes early, keep track of my commitments, and ask for help or discuss a realistic alternative before a delay becomes a problem.
